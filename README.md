@@ -27,7 +27,6 @@ Happy to talk through the methodology.
 ---
 
 ## What I'm working on
-- Submitted my master's thesis (speech · acoustics · clinical ML) · defence pending
 - Building end-to-end portfolio projects from data prep to deployed API
 
 ---
