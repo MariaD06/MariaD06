@@ -37,7 +37,9 @@ Happy to talk through the methodology.
 Shipment lead-time regression pipeline. DuckDB SQL for data preparation,
 scikit-learn and XGBoost with chronological cross-validation, FastAPI for
 serving predictions. Includes leakage diagnostics and feature ablation analysis.
-`Python` `scikit-learn` `XGBoost` `FastAPI` `SQL` `pytest` `CI`
+`Python` `SQL` `DuckDB` `scikit-learn` `XGBoost` `FastAPI`
+`Docker` `Google Cloud Run` `Google Cloud Build`
+`pytest` `MLOps` `CI/CD`
 
 ### [Employee Attrition Analysis](https://github.com/MariaD06/employee-attrition-rate)
 Statistical analysis of employee attrition and job satisfaction in R.
