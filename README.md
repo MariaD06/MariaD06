@@ -1,28 +1,14 @@
 # Hi, I am Maria
 
-I started in psychology because I wanted to improve people's lives.
-I moved into data science for the same reason, just at a different scale.
+I started in psychology because I wanted to improve people's lives. I moved into data science for the same reason, just at a different scale.
 
-What I've learned across a sleep lab, an energy market forecasting team, an
-automotive research project, and an AI consulting team is that the technical
-work is rarely the hardest part. The hardest part is building something that
-actually gets used. That means understanding the people on both ends of it.
-The clinician who needs to trust the output. The manager who needs to justify
-the investment. The patient who needs it to be simple enough to use at home.
+What I've learned across a sleep lab, an energy market forecasting team, an automotive research project, and an AI consulting team is that the technical work is rarely the hardest part. The harder part is building something that actually gets used. That means understanding the people on both ends of it. The user who needs the solution to make their work easier. The engineer who needs to understand how it works. And the manager who needs to see why it is worth investing in.
 
-My master's thesis is one example of the kind of problem I want to work on:
-speech-based prediction of Mild Cognitive Impairment using acoustic feature
-extraction and an ML pipeline, conducted at the Hertie Institute for AI in
-Brain Health in Tübingen. Early detection of cognitive decline is chronically
-underdetected. I think technology can change that.
+My master's thesis brought my psychology and technical background together. At the Hertie Institute for AI in Brain Health in Tübingen, I investigated the prediction of Mild Cognitive Impairment from speech using acoustic feature extraction and machine learning.
 
-I'm drawn to health and clinical applications, but I've worked across energy
-markets, automotive data science, and AI consulting. What stays the same
-across all of it is the need to communicate on the right level and build
-things people actually want to use.
+I've worked across healthcare, energy markets, automotive data science, and AI consulting. The setting changes, but what stays the same is the need to understand what people actually need, communicate on the right level, and turn technical possibilities into solutions that create real value.
 
-My thesis code is not yet public due to medical data restrictions.
-Happy to talk through the methodology.
+My thesis code is not public due to medical data restrictions, but I'm always happy to talk through the methodology.
 
 ---
 
