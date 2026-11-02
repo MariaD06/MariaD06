@@ -2,18 +2,9 @@
 
 I started in psychology because I wanted to improve people's lives. I moved into data science for the same reason, just at a different scale.
 
-What I've learned across a sleep lab, an energy market forecasting team, an automotive research project, and an AI consulting team is that the technical work is rarely the hardest part. The harder part is building something that actually gets used. That means understanding the people on both ends of it. The user who needs the solution to make their work easier. The engineer who needs to understand how it works. And the manager who needs to see why it is worth investing in.
+What I've learned across healthcare, the energy domain, automotive data science, and AI consulting is that the technical work is rarely the hardest part. The harder part is building something that actually gets used. That means understanding the people on both ends of it. The user who needs the solution to make their work easier. The engineer who needs to understand how it works. And the manager who needs to see why it is worth investing in.
 
-My master's thesis brought my psychology and technical background together. At the Hertie Institute for AI in Brain Health in Tübingen, I investigated the prediction of Mild Cognitive Impairment from speech using acoustic feature extraction and machine learning.
-
-I've worked across healthcare, energy markets, automotive data science, and AI consulting. The setting changes, but what stays the same is the need to understand what people actually need, communicate on the right level, and turn technical possibilities into solutions that create real value.
-
-My thesis code is not public due to medical data restrictions, but I'm always happy to talk through the methodology.
-
----
-
-## What I'm working on
-- Building end-to-end portfolio projects from data prep to deployed API
+Today, I work in Data & AI Product Management, bringing these perspectives together by connecting business and domain needs with technical possibilities and helping turn them into data and AI products that create real value.
 
 ---
 
